@@ -955,6 +955,11 @@
       "statusCode": 301
     },
     {
+      "source": "/readme",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/readme.html/",
       "destination": "/",
       "statusCode": 301
