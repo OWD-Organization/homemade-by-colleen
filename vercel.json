@@ -1,80 +1,1422 @@
 {
   "cleanUrls": true,
+  "trailingSlash": false,
   "redirects": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "10"
+        }
+      ],
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "13"
+        }
+      ],
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "14"
+        }
+      ],
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "597"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "638"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-mt-lebanon-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "647"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-collier-township-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "653"
+        }
+      ],
+      "destination": "/service-areas",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "655"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-south-fayette-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "664"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-peters-township-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "671"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-mcmurray-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "680"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-bridgeville-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "686"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-oakmont-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2154"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2257"
+        }
+      ],
+      "destination": "/about-us#team",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2281"
+        }
+      ],
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2591"
+        }
+      ],
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2707"
+        }
+      ],
+      "destination": "/blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2709"
+        }
+      ],
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p",
+          "value": "2892"
+        }
+      ],
+      "destination": "/blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "p"
+        }
+      ],
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "10"
+        }
+      ],
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "13"
+        }
+      ],
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "14"
+        }
+      ],
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "597"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "638"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-mt-lebanon-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "647"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-collier-township-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "653"
+        }
+      ],
+      "destination": "/service-areas",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "655"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-south-fayette-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "664"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-peters-township-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "671"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-mcmurray-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "680"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-bridgeville-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "686"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service-oakmont-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2154"
+        }
+      ],
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2257"
+        }
+      ],
+      "destination": "/about-us#team",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2281"
+        }
+      ],
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2591"
+        }
+      ],
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2707"
+        }
+      ],
+      "destination": "/blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2709"
+        }
+      ],
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id",
+          "value": "2892"
+        }
+      ],
+      "destination": "/blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "page_id"
+        }
+      ],
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "cat"
+        }
+      ],
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "tag"
+        }
+      ],
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "query",
+          "key": "author"
+        }
+      ],
+      "destination": "/blog",
+      "statusCode": 301
+    },
     {
       "source": "/about-us/contact-us",
       "destination": "/contact-us",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/contact-us/",
+      "destination": "/contact-us",
+      "statusCode": 301
     },
     {
       "source": "/about-us/reviews",
       "destination": "/reviews",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/reviews/",
+      "destination": "/reviews",
+      "statusCode": 301
     },
     {
       "source": "/about-us/meet-the-team",
       "destination": "/about-us#team",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/meet-the-team/",
+      "destination": "/about-us#team",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/service-areas/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/service-areas/meal-prep-delivery-service-upper-st-clair-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-colleen",
+      "destination": "/about-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-colleen/",
+      "destination": "/about-us",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-bridgeville-pennsylvania",
       "destination": "/meal-prep-delivery-service-bridgeville-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-bridgeville-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-bridgeville-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-collier-township-pennsylvania",
       "destination": "/meal-prep-delivery-service-collier-township-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-collier-township-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-collier-township-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-mcmurray-pennsylvania",
       "destination": "/meal-prep-delivery-service-mcmurray-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-mcmurray-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-mcmurray-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-mt-lebanon-pennsylvania",
       "destination": "/meal-prep-delivery-service-mt-lebanon-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-mt-lebanon-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-mt-lebanon-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-oakmont-pennsylvania",
       "destination": "/meal-prep-delivery-service-oakmont-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-oakmont-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-oakmont-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-peters-township-pennsylvania",
       "destination": "/meal-prep-delivery-service-peters-township-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-peters-township-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-peters-township-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-south-fayette-pennsylvania",
       "destination": "/meal-prep-delivery-service-south-fayette-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-south-fayette-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-south-fayette-pennsylvania",
+      "statusCode": 301
     },
     {
       "source": "/service-areas/meal-prep-delivery-service-upper-st-clair-pennsylvania",
       "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-upper-st-clair-pennsylvania/",
+      "destination": "/meal-prep-delivery-service-upper-st-clair-pennsylvania",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-nevillewood-pennsylvania",
+      "destination": "/service-areas",
+      "statusCode": 301
+    },
+    {
+      "source": "/service-areas/meal-prep-delivery-service-nevillewood-pennsylvania/",
+      "destination": "/service-areas",
+      "statusCode": 301
     },
     {
       "source": "/2025/10/10/flexible-meal-prep-in-pittsburgh-no-subscription-needed",
       "destination": "/blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/2025/10/10/flexible-meal-prep-in-pittsburgh-no-subscription-needed/",
+      "destination": "/blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed",
+      "statusCode": 301
     },
     {
       "source": "/2025/10/13/why-our-fresh-meal-prep-stands-out-local-ingredients-matter",
       "destination": "/blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/2025/10/13/why-our-fresh-meal-prep-stands-out-local-ingredients-matter/",
+      "destination": "/blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh",
+      "statusCode": 301
+    },
+    {
+      "source": "/2023/11/30/hello-world",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/2023/11/30/hello-world/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/uncategorized/hello-world",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/uncategorized/hello-world/",
+      "destination": "/blog",
+      "statusCode": 301
     },
     {
       "source": "/category/colleens-kitchen-chronicles",
       "destination": "/blog",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/category/colleens-kitchen-chronicles/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/uncategorized",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/uncategorized/",
+      "destination": "/blog",
+      "statusCode": 301
     },
     {
       "source": "/cater",
       "destination": "/contact-us",
-      "permanent": true
+      "statusCode": 301
+    },
+    {
+      "source": "/cater/",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/admin",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/admin/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/thomas-eberts",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/thomas-eberts/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/seasonal-specials",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/seasonal-specials/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/weekly-menu",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/weekly-menu/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/coming-soon",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/coming-soon/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comments/feed",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/comments/feed/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/fresh-weekly-menu",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/fresh-weekly-menu/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/homemade-by-colleen-reviews",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/homemade-by-colleen-reviews/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-it-works",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-it-works/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations.kml",
+      "destination": "/service-areas",
+      "statusCode": 301
+    },
+    {
+      "source": "/locations.kml/",
+      "destination": "/service-areas",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/my-account/",
+      "destination": "/contact-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/products",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/recipes",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/recipes/",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/seasonal-specials",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/seasonal-specials/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-and-conditions",
+      "destination": "/terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/terms-and-conditions/",
+      "destination": "/terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonials",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonials/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial_category/client-reviews",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial_category/client-reviews/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/local-sitemap.xml",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/local-sitemap.xml/",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-sitemap.xml",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-sitemap.xml/",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/main-sitemap.xsl",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/main-sitemap.xsl/",
+      "destination": "/sitemap_index.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-login.php",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-login.php/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/xmlrpc.php",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/xmlrpc.php/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-cron.php",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-cron.php/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/readme.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/readme.html/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/license.txt",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/license.txt/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/alexandra-simcho",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/alexandra-simcho/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/carol-enterline",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/carol-enterline/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/courtney-chieffallo",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/courtney-chieffallo/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/gabe-karen-funaro",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/gabe-karen-funaro/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/kathryn",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/kathryn/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/katie-kearney",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/katie-kearney/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/lisa-stovash",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/lisa-stovash/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/mandi-casey",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/mandi-casey/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/marissa",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/marissa/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/rebecca-leyshock",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/rebecca-leyshock/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/sarah-delfrate",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/sarah-delfrate/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/shana-trunzo",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/shana-trunzo/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/sharon-caye",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/sharon-caye/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/stacey-hudson",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/stacey-hudson/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/tara-heidenreich",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/tara-heidenreich/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/the-copanzzi-family",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/the-copanzzi-family/",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/beef-meatballs-1-dozen",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/beef-meatballs-1-dozen/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/chicken-meatballs-1-dozen",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/chicken-meatballs-1-dozen/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/chicken-meatballs",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/chicken-meatballs/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/copy-of-chicken-meatballs",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/copy-of-chicken-meatballs/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/energy-bites-1-dozen",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/energy-bites-1-dozen/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/gluten-free-pumpkin-muffins-1-dozen",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/gluten-free-pumpkin-muffins-1-dozen/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/healthy-meal-options",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/healthy-meal-options/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/meals",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/meals/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/overnight-oats",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/overnight-oats/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/quart-of-marinara-sauce",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/quart-of-marinara-sauce/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/turkey-meatballs",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/turkey-meatballs/",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/category",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/:path*",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/:path*",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/author",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/:path*",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed/:path*",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/comments",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/comments/:path*",
+      "destination": "/blog",
+      "statusCode": 301
+    },
+    {
+      "source": "/products",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/products/:path*",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/collections/:path*",
+      "destination": "/meal-prep-delivery-service",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial/:path*",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial_category",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/testimonial_category/:path*",
+      "destination": "/reviews",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/:path*",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-includes",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-includes/:path*",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-json",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-json/:path*",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-admin",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-admin/:path*",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path(.*)\\.html",
+      "destination": "/:path",
+      "statusCode": 301
+    },
+    {
+      "source": "/:path*/",
+      "destination": "/:path*",
+      "statusCode": 301
     }
   ],
   "headers": [
