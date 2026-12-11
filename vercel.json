@@ -700,6 +700,16 @@
       "statusCode": 301
     },
     {
+      "source": "/home",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home/",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
       "source": "/author/admin",
       "destination": "/blog",
       "statusCode": 301
