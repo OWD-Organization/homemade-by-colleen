@@ -195,18 +195,22 @@ Flat files at the repo root; no directory per page.
     meal-prep-delivery-service.html   internal page, linked from "How it works"
     styles.css                        shared design system, linked by every page
     build-assets/                     images and SVGs
-    sitemap_index.xml + *-sitemap.xml mirror of the WordPress sitemap (20 URLs)
+    privacy-policy.html               privacy policy
+    terms.html                        terms of use
+    sitemap_index.xml + *-sitemap.xml live URLs, including the legal pages
     robots.txt
-    vercel.json                       cleanUrls: true
+    vercel.json                       cleanUrls: true, trailingSlash: false
     scrape/                           reference only, excluded from the deploy
 
 Page-specific components live in that page's own inline `<style>` block, placed
 after the `styles.css` link so the cascade lets a page override a shared rule
 where it genuinely differs. Anything two pages share belongs in `styles.css`.
 
-Internal links are relative file paths (`meal-prep-delivery-service.html`), never
-absolute (`/meal-prep-delivery-service/`). An absolute path resolves to the
-filesystem root when the file is opened directly, which breaks local navigation.
-`trailingSlash` must stay off in vercel.json for the same reason.
+Internal links are clean root paths (`/meal-prep-delivery-service`), including
+the home page as `/`. Asset URLs are root paths too (`/styles.css`,
+`/build-assets/...`). `cleanUrls` stays true and `trailingSlash` stays false, so
+`/page/`, `/page.html`, and `/index.html` redirect to the clean canonical URL.
+A relative `.html` href on a trailing-slash URL resolves inside a fake directory
+and 404s, which is why the links are absolute.
 
 No breadcrumbs anywhere on the site.
