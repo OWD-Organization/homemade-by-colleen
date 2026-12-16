@@ -32,21 +32,38 @@
   /* Homepage intro under the H1. Step-2 keeps the H1 as the dominant line. */
   .hero-intro h2{font-size:var(--step-2);letter-spacing:var(--tr-heading);max-width:22ch}
   .hero-intro p{margin-top:0.7rem}
-  /* Subtle press mention. Home only. */
+  /* Press mention, home only. Sits under the hero. */
   .trust-strip{
     background:var(--c-cream-2);
     border-bottom:var(--bd-hair);
   }
   .trust-strip .shell{
     display:flex;
+    justify-content:center;
+    padding-block:clamp(1.15rem, 2.2vw, 1.65rem);
+  }
+  .trust-strip-line{
+    margin:0;
+    display:flex;
+    flex-wrap:wrap;
     align-items:center;
-    min-height:3rem;
-    padding-block:0.55rem;
+    justify-content:center;
+    gap:0.35em 0.55em;
+    text-align:center;
+  }
+  .trust-strip-label{
+    font-family:var(--font-body);
+    font-weight:500;
+    font-size:var(--step--1);
+    letter-spacing:var(--tr-label);
+    text-transform:uppercase;
+    color:var(--c-ink-soft);
   }
   .trust-strip a{
-    color:var(--c-ink);
+    font-family:var(--font-display);
     font-weight:700;
-    font-size:var(--step--1);
+    font-size:var(--step-0);
+    color:var(--c-ink);
     text-decoration:underline;
     text-underline-offset:0.18em;
     display:inline-flex;
@@ -150,7 +167,10 @@
 <!-- ===================== KEYSTONE ===================== -->
 <div class="trust-strip">
   <div class="shell">
-    <a href="https://keystonenewsroom.com/local/food-drink/best-meal-kits-pittsburgh/" target="_blank" rel="noopener">As featured in Keystone Newsroom<span class="sr-only"> (opens in a new tab)</span></a>
+    <p class="trust-strip-line">
+      <span class="trust-strip-label">As featured in</span>
+      <a href="https://keystonenewsroom.com/local/food-drink/best-meal-kits-pittsburgh/" target="_blank" rel="noopener">Keystone Newsroom<span class="sr-only"> (opens in a new tab)</span></a>
+    </p>
   </div>
 </div>
 
