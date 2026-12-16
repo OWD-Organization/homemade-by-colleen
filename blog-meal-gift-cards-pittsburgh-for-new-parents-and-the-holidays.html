@@ -264,10 +264,16 @@
         <p>Join our kitchen family and discover weekly homemade treasures delivered to your doorstep. Get exclusive recipes passed down through generations, early access to our seasonal menus, and helpful tips for making mealtime special without the stress. Plus, be the first to know about new dishes, family meal bundles, and our grandmother-inspired baked treats.</p>
       </div>
     </div>
-    <form class="reveal" style="--d:100ms" onsubmit="return false">
+    <form class="reveal" style="--d:100ms" data-form-type="newsletter" method="post" action="/api/forms">
       <label for="nl-email">Email</label>
       <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <p class="hp" aria-hidden="true">
+        <label for="nl-company">Website</label>
+        <input id="nl-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </p>
+      <input type="hidden" name="form_type" value="newsletter">
       <button class="btn btn--paper" type="submit">Sign up for free</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
     </form>
   </div>
   <div class="garden" aria-hidden="true">
@@ -423,5 +429,6 @@
   });
 })();
 </script>
+<script src="/forms.js"></script>
 </body>
 </html>

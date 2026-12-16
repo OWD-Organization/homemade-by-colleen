@@ -148,14 +148,14 @@
       <span class="lbl lbl--paper">Weekly menu signup</span>
       <h2>Sign up below and save $15 on your first order</h2>
     </div>
-    <form class="contact-form reveal" style="--d:70ms" onsubmit="return false">
+    <form class="contact-form reveal" style="--d:70ms" data-form-type="contact" method="post" action="/api/forms">
       <p class="field">
         <label for="c-first">First name <span aria-hidden="true">*</span></label>
-        <input id="c-first" name="first" type="text" autocomplete="given-name" required>
+        <input id="c-first" name="first_name" type="text" autocomplete="given-name" required>
       </p>
       <p class="field">
         <label for="c-last">Last name <span aria-hidden="true">*</span></label>
-        <input id="c-last" name="last" type="text" autocomplete="family-name" required>
+        <input id="c-last" name="last_name" type="text" autocomplete="family-name" required>
       </p>
       <p class="field">
         <label for="c-email">Email <span aria-hidden="true">*</span></label>
@@ -165,9 +165,15 @@
         <label for="c-phone">Phone <span aria-hidden="true">*</span></label>
         <input id="c-phone" name="phone" type="tel" autocomplete="tel" required>
       </p>
+      <p class="hp" aria-hidden="true">
+        <label for="c-company">Website</label>
+        <input id="c-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </p>
+      <input type="hidden" name="form_type" value="contact">
       <p class="field field--wide">
         <button class="btn btn--paper" type="submit">Sign up now</button>
       </p>
+      <p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
     </form>
   </div>
 </section>
@@ -206,10 +212,16 @@
         <p>Join our kitchen family and discover weekly homemade treasures delivered to your doorstep. Get exclusive recipes passed down through generations, early access to our seasonal menus, and helpful tips for making mealtime special without the stress. Plus, be the first to know about new dishes, family meal bundles, and our grandmother-inspired baked treats.</p>
       </div>
     </div>
-    <form class="reveal" style="--d:100ms" onsubmit="return false">
+    <form class="reveal" style="--d:100ms" data-form-type="newsletter" method="post" action="/api/forms">
       <label for="nl-email">Email</label>
       <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <p class="hp" aria-hidden="true">
+        <label for="nl-company">Website</label>
+        <input id="nl-company" name="company_website" type="text" tabindex="-1" autocomplete="off">
+      </p>
+      <input type="hidden" name="form_type" value="newsletter">
       <button class="btn btn--paper" type="submit">Sign up for free</button>
+      <p class="form-status" data-form-status role="status" aria-live="polite" aria-atomic="true"></p>
     </form>
   </div>
   <div class="garden" aria-hidden="true">
@@ -365,5 +377,6 @@
   });
 })();
 </script>
+<script src="/forms.js"></script>
 </body>
 </html>
