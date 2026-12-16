@@ -91,6 +91,27 @@ function parseSubmission(body, referer) {
     return { error: 'Unknown form.' };
   }
 
+  const email = normalizeEmail(body.email);
+  const pageUrl = httpUrl(body.page_url) || httpUrl(referer);
+
+  if (formType === 'newsletter') {
+    const firstName = clip(body.first_name || body.first || body.name, 80);
+    if (!firstName) return { error: 'First name and email are required.' };
+    if (!email) return { error: 'Enter a valid email address.' };
+    return {
+      payload: {
+        form_type: formType,
+        first_name: firstName,
+        last_name: '',
+        email: email,
+        phone: '',
+        message: '',
+        page_url: pageUrl,
+        submitted_at: new Date().toISOString()
+      }
+    };
+  }
+
   let firstName = clip(body.first_name || body.first, 80);
   let lastName = clip(body.last_name || body.last, 80);
   if (!firstName && !lastName) {
@@ -103,23 +124,13 @@ function parseSubmission(body, referer) {
     lastName = split.last_name;
   }
 
-  const email = normalizeEmail(body.email);
-  let phone = clip(body.phone, 40);
-  let message = clip(body.message, 4000, true);
+  const phone = clip(body.phone, 40);
+  const message = clip(body.message, 4000, true);
 
-  if (formType === 'newsletter') {
-    firstName = '';
-    lastName = '';
-    phone = '';
-    message = '';
-    if (!email) return { error: 'Enter a valid email address.' };
-  } else if (!firstName && !lastName) {
+  if (!firstName && !lastName) {
     return { error: 'Name and email are required.' };
-  } else if (!email) {
-    return { error: 'Enter a valid email address.' };
   }
-
-  const pageUrl = httpUrl(body.page_url) || httpUrl(referer);
+  if (!email) return { error: 'Enter a valid email address.' };
 
   return {
     payload: {

@@ -411,8 +411,16 @@
       </div>
     </div>
     <form class="reveal" style="--d:100ms" data-form-type="newsletter" method="post" action="/api/forms">
-      <label for="nl-email">Email</label>
-      <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+      <div class="news-fields">
+        <p class="field">
+          <label for="nl-first">First name</label>
+          <input id="nl-first" name="first_name" type="text" autocomplete="given-name" required>
+        </p>
+        <p class="field">
+          <label for="nl-email">Email</label>
+          <input id="nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+        </p>
+      </div>
       <p class="hp" aria-hidden="true">
         <label for="nl-company">Website</label>
         <input id="nl-company" name="company_website" type="text" tabindex="-1" autocomplete="off">

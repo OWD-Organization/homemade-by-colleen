@@ -1049,7 +1049,14 @@ form button.btn:disabled{cursor:wait;opacity:0.72}
   letter-spacing:var(--tr-label);text-transform:uppercase;font-size:var(--step--1);
 }
 .news h2{font-size:var(--step-3);margin:0.3em 0 0.8em;text-transform:uppercase}
-.news form{display:grid;gap:1rem;justify-items:start}
+.news form{display:grid;gap:1rem;justify-items:start;width:100%}
+.news-fields{
+  display:grid;width:100%;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:1rem;
+}
+.news-fields .field{margin:0;display:grid;gap:0.4rem;min-width:0}
+@media (max-width:48rem){ .news-fields{grid-template-columns:1fr} }
 .news label{justify-self:start}
 .news label{
   font-family:var(--font-display);font-weight:700;
