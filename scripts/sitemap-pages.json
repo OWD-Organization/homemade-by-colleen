@@ -1,0 +1,26 @@
+{
+  "dating": "Each lastmod is the date of the last git commit that changed visible text inside <main>. Shared header, footer, and schema-only commits do not count. After a real content edit, change that page's lastmod here, then run: node scripts/build-sitemaps.js",
+  "pages": [
+    {"file": "index.html", "loc": "https://www.homemadebycolleen.com/", "lastmod": "2026-12-16", "priority": "1.0", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "service-areas.html", "loc": "https://www.homemadebycolleen.com/service-areas", "lastmod": "2026-12-16", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "about-us.html", "loc": "https://www.homemadebycolleen.com/about-us", "lastmod": "2026-12-16", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "reviews.html", "loc": "https://www.homemadebycolleen.com/reviews", "lastmod": "2026-12-16", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "gift-cards.html", "loc": "https://www.homemadebycolleen.com/gift-cards", "lastmod": "2026-10-29", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "contact-us.html", "loc": "https://www.homemadebycolleen.com/contact-us", "lastmod": "2026-12-01", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "blog.html", "loc": "https://www.homemadebycolleen.com/blog", "lastmod": "2026-12-01", "priority": "0.7", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-bridgeville-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-bridgeville-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-collier-township-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-collier-township-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-mcmurray-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-mcmurray-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-mt-lebanon-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-mt-lebanon-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-oakmont-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-oakmont-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-peters-township-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-peters-township-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-south-fayette-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-south-fayette-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "meal-prep-delivery-service-upper-st-clair-pennsylvania.html", "loc": "https://www.homemadebycolleen.com/meal-prep-delivery-service-upper-st-clair-pennsylvania", "lastmod": "2026-12-16", "priority": "0.9", "sitemap": "page", "schemaDates": 1},
+    {"file": "privacy-policy.html", "loc": "https://www.homemadebycolleen.com/privacy-policy", "lastmod": "2026-12-01", "priority": "0.3", "sitemap": "page", "schemaDates": 1},
+    {"file": "terms.html", "loc": "https://www.homemadebycolleen.com/terms", "lastmod": "2026-12-01", "priority": "0.3", "sitemap": "page", "schemaDates": 1},
+    {"file": "blog-meal-gift-cards-pittsburgh-for-new-parents-and-the-holidays.html", "loc": "https://www.homemadebycolleen.com/blog-meal-gift-cards-pittsburgh-for-new-parents-and-the-holidays", "lastmod": "2026-12-01", "priority": "0.6", "sitemap": "post", "schemaDates": 2},
+    {"file": "blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed.html", "loc": "https://www.homemadebycolleen.com/blog-flexible-meal-prep-in-pittsburgh-no-subscription-needed", "lastmod": "2026-12-01", "priority": "0.6", "sitemap": "post", "schemaDates": 2},
+    {"file": "blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh.html", "loc": "https://www.homemadebycolleen.com/blog-fresh-local-ingredients-for-meal-prep-in-pittsburgh", "lastmod": "2026-12-01", "priority": "0.6", "sitemap": "post", "schemaDates": 2}
+  ]
+}
