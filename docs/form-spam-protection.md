@@ -74,3 +74,5 @@ Set these three values on the Vercel project, then redeploy:
 - `FORM_TOKEN_SECRET`
 
 `HMBC_GHL_WEBHOOK_URL` must already be set, as it is today.
+
+The privacy policy on this site now says that Cloudflare Turnstile checks a form submission and receives the technical information a browser normally sends, such as an IP address.
