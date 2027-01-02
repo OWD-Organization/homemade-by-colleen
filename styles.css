@@ -1744,3 +1744,65 @@ a.opu-todo:hover{background: var(--c-yellow)}
   from{opacity: 0; translate: 0 14px}
   to{opacity: 1; translate: 0 0}
 }
+
+/* =========================================================
+   BITES REVIEW PAGES
+   Shared by /bites-a and /bites-b only. Scoped to body.bites
+   so the rest of the site stays as it is.
+   ========================================================= */
+body.bites{overflow-x:hidden}
+body.bites main{overflow-x:clip}
+.bites-actions{
+  display:flex;flex-wrap:wrap;gap:1rem 1.15rem;align-items:center;
+}
+.bites-actions .btn{justify-content:center;text-align:center;white-space:nowrap}
+.bites-pair{
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:clamp(1.25rem,2.5vw,2rem);
+}
+.bites-card{
+  background:var(--c-paper);
+  border:var(--bd-hard);
+  box-shadow:var(--sh-x) var(--sh-y) 0 var(--c-ink);
+  min-width:0;
+}
+.bites-card img{
+  width:100%;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-bottom:var(--bd-hard);
+}
+.bites-card-body{padding:clamp(1.1rem,2vw,1.5rem)}
+.bites-card h3{font-size:var(--step-1);margin:0.35rem 0 0.7rem}
+.bites-price{
+  font-family:var(--font-display);font-weight:800;
+  font-size:var(--step-2);letter-spacing:var(--tr-numeral);
+  margin:0 0 0.75rem;
+}
+.bites-card p{margin:0 0 0.85em;color:var(--fg)}
+.bites-card p:last-child{margin-bottom:0}
+.bites-kicker{
+  display:inline-block;
+  font-family:var(--font-display);font-weight:700;
+  font-size:var(--step--1);letter-spacing:var(--tr-label);
+  text-transform:uppercase;
+}
+.bites-strip{
+  background:var(--c-cream-2);
+  border-block:var(--bd-hard);
+}
+.bites-strip .shell{
+  display:flex;flex-wrap:wrap;align-items:center;
+  justify-content:space-between;gap:1rem 1.5rem;
+  padding-block:clamp(1.15rem,2.4vw,1.7rem);
+}
+.bites-strip h2{font-size:var(--step-1);max-width:22ch}
+.bites-strip p{margin:0.35rem 0 0;max-width:46ch}
+.bites-note{
+  font-size:var(--step--1);color:var(--c-ink-soft);margin:0.75rem 0 0;
+}
+@media (max-width:48rem){
+  .bites-pair{grid-template-columns:1fr}
+  .bites-actions .btn{width:100%}
+}
