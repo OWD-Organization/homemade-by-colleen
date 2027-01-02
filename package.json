@@ -1,0 +1,7 @@
+{
+  "name": "homemade-by-colleen",
+  "private": true,
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  }
+}

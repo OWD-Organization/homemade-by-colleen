@@ -2,6 +2,19 @@
 // the GoHighLevel inbound webhook in HMBC_GHL_WEBHOOK_URL.
 // The URL is read per request. A missing value returns 500 and does not
 // throw while the project is built.
+// Spam checks run only on this POST. Page GET requests are never challenged.
+
+const {
+  originAllowed,
+  clientIp,
+  verifyFormToken,
+  tokenErrorMessage,
+  turnstileTokenFromBody,
+  verifyTurnstile,
+  isDuplicateSubmission,
+  rememberSubmission,
+  forgetSubmission
+} = require('../lib/form-protection');
 
 const MAX_BODY = 20000;
 const SUCCESS = {
@@ -30,6 +43,14 @@ async function route(req, res) {
     return;
   }
 
+  if (!originAllowed(req)) {
+    send(req, res, 403, {
+      ok: false,
+      error: 'This form can only be sent from the Homemade By Colleen website. Call (412) 998-8404 if you need help.'
+    });
+    return;
+  }
+
   const body = await readBody(req);
   if (honeypotFilled(body)) {
     console.error('Dropped a form submission that filled the honeypot.');
@@ -37,9 +58,29 @@ async function route(req, res) {
     return;
   }
 
+  const timing = verifyFormToken(body && body.token);
+  if (!timing.ok) {
+    send(req, res, 400, { ok: false, error: tokenErrorMessage(timing.reason) });
+    return;
+  }
+
+  const turnstile = await verifyTurnstile(turnstileTokenFromBody(body), clientIp(req));
+  if (!turnstile.ok) {
+    send(req, res, 400, {
+      ok: false,
+      error: 'Please complete the check and try again. You can also call (412) 998-8404.'
+    });
+    return;
+  }
+
   const parsed = parseSubmission(body, req.headers.referer || req.headers.referrer || '');
   if (parsed.error) {
     send(req, res, 400, { ok: false, error: parsed.error });
+    return;
+  }
+
+  if (isDuplicateSubmission(parsed.payload.form_type, parsed.payload.email)) {
+    send(req, res, 200, { ok: true, message: SUCCESS[parsed.payload.form_type] });
     return;
   }
 
@@ -55,6 +96,8 @@ async function route(req, res) {
     return;
   }
 
+  rememberSubmission(parsed.payload.form_type, parsed.payload.email);
+
   let response;
   try {
     response = await fetch(webhookUrl, {
@@ -67,12 +110,14 @@ async function route(req, res) {
       signal: AbortSignal.timeout(8000)
     });
   } catch (err) {
+    forgetSubmission(parsed.payload.form_type, parsed.payload.email);
     logSafe('Webhook request failed', err, webhookUrl);
     send(req, res, 502, { ok: false, error: 'Could not deliver the form. Please try again.' });
     return;
   }
 
   if (!response.ok) {
+    forgetSubmission(parsed.payload.form_type, parsed.payload.email);
     console.error('Webhook returned HTTP ' + response.status);
     send(req, res, 502, { ok: false, error: 'Could not deliver the form. Please try again.' });
     return;
