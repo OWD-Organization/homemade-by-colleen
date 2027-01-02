@@ -10,3 +10,5 @@ build-assets/flower-a.svg
 build-assets/flower-bud.svg
 build-assets/flower-c.svg
 audit-evidence/
+tests/
+package.json
